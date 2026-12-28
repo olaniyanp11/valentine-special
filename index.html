@@ -1,371 +1,174 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>💖 Valentine's Proposal</title>
-    
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
-    
-    <style>
-        body {
-            font-family: 'Quicksand', 'Comic Sans MS', cursive, sans-serif;
-        }
-        
-        .font-pacifico {
-            font-family: 'Pacifico', cursive;
-        }
-        
-        @keyframes float {
-            0%   { transform: translateY(0) rotate(0deg); opacity: 0; }
-            10%  { opacity: 0.3; }
-            90%  { opacity: 0.3; }
-            100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
-        }
-        
-        .floating-heart {
-            animation: float linear infinite;
-        }
-        
-        @keyframes pulse {
-            0%, 100% { transform: scale(1); }
-            50%      { transform: scale(1.05); }
-        }
-        
-        .pulse-animation {
-            animation: pulse 1.5s ease-in-out infinite;
-        }
-        
-        @keyframes bounce {
-            0%, 100% { transform: translateY(0); }
-            50%      { transform: translateY(-20px); }
-        }
-        
-        .bounce-animation {
-            animation: bounce 2s ease-in-out infinite;
-        }
-        
-        @keyframes confetti {
-            0%   { transform: translateY(-100vh) rotate(0deg); opacity: 1; }
-            100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
-        }
-        
-        .confetti {
-            animation: confetti linear forwards;
-        }
-        
-        @keyframes shake {
-            0%, 100% { transform: translateX(0); }
-            25%  { transform: translateX(-8px) rotate(-4deg); }
-            75%  { transform: translateX(8px) rotate(4deg); }
-        }
-        
-        .shake-animation {
-            animation: shake 0.5s ease-in-out;
-        }
-        
-        .gradient-text {
-            background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-        
-        .bg-valentine {
-            background: linear-gradient(135deg, #ffeef8 0%, #fff5f7 25%, #ffe8f5 50%, #fff0f9 75%, #ffe5f4 100%);
-        }
-
-        /* Responsive adjustments */
-        @media (max-width: 640px) {
-            h1 { font-size: 2.5rem; line-height: 1.1; }
-            .text-8xl { font-size: 5rem; }
-            .text-6xl { font-size: 3.5rem; }
-            .text-5xl { font-size: 2.75rem; }
-            .text-4xl { font-size: 2rem; }
-            .text-3xl { font-size: 1.5rem; }
-            .text-2xl { font-size: 1.25rem; }
-            .p-16, .p-20 { padding: 2rem !important; }
-            .p-5  { padding: 1.25rem !important; }
-            button { min-height: 3.5rem; }
-            input  { font-size: 1.1rem !important; padding: 1rem !important; }
-            #noBtn, #yesBtn {
-                padding-left: 2.5rem !important;
-                padding-right: 2.5rem !important;
-                font-size: 1.4rem !important;
-            }
-        }
-
-        @media (max-width: 380px) {
-            h1 { font-size: 2.1rem; }
-            .text-8xl { font-size: 4.2rem; }
-            .text-6xl { font-size: 3rem; }
-            .p-16, .p-20 { padding: 1.5rem !important; }
-            button { font-size: 1.1rem !important; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Sarah ❤</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#2a0a1c;--rose:#e8557f;--blush:#ffd9e2;--gold:#f2c572;--paper:#fff8f3;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:radial-gradient(circle at 50% 20%,#6d1b45,var(--wine) 70%) fixed;color:var(--paper);font:500 1.3rem/1.6 'Cormorant Garamond',Georgia,serif;text-align:center;overflow-x:hidden}
+section{display:none;min-height:100vh;max-width:36rem;margin:auto;padding:3rem 1.25rem;flex-direction:column;align-items:center;justify-content:center;gap:1.5rem}
+section.on{display:flex;animation:in 1s ease}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+h1,h2{font-family:'Great Vibes',cursive;font-weight:400;line-height:1.2;color:var(--blush)}
+h1{font-size:clamp(3.6rem,17vw,6rem)}
+h2{font-size:clamp(2.6rem,11vw,3.8rem)}
+button{font:700 1.3rem 'Cormorant Garamond',serif;border:0;border-radius:99px;padding:.8rem 2.4rem;cursor:pointer;background:var(--gold);color:var(--wine)}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.env{position:relative;width:220px;height:145px;background:var(--blush);border-radius:8px;box-shadow:0 20px 50px #0007;animation:bob 3s ease-in-out infinite}
+.env:before{content:"";position:absolute;inset:0 0 40%;background:#f4b6c6;clip-path:polygon(0 0,100% 0,50% 100%)}
+.env:after{content:"❤";position:absolute;left:50%;top:60%;translate:-50% -50%;font-size:2.6rem;color:#b3163f}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.frame{width:min(100%,22rem);background:var(--paper);padding:12px 12px 0;border-radius:6px;box-shadow:0 25px 60px #0008;rotate:-2deg}
+.view{aspect-ratio:4/5;overflow:hidden;background:var(--blush)}
+.track{display:flex;height:100%;transition:transform .7s ease;touch-action:pan-y}
+.slide{min-width:100%;height:100%;display:grid;place-items:center;color:var(--wine)}
+.slide img{width:100%;height:100%;object-fit:cover}
+.cap{font:2rem 'Great Vibes',cursive;color:var(--wine);padding:.5rem;min-height:4.2rem}
+.nav{display:flex;gap:1.5rem;align-items:center}
+.nav button{background:none;color:var(--blush);border:1px solid var(--blush);padding:.2rem 1.1rem}
+.letter{background:var(--paper);color:var(--wine);padding:2rem 1.5rem;border-radius:6px;text-align:left;border-top:6px solid var(--gold)}
+.letter p+p{margin-top:1rem}
+.sign{font:2rem 'Great Vibes',cursive;text-align:right}
+.choices{display:flex;gap:1.5rem;flex-wrap:wrap;justify-content:center;align-items:center;min-height:9rem}
+#yes{background:var(--rose);color:#fff;font-size:1.6rem;transition:scale .3s}
+#no{background:var(--blush);transition:translate .25s}
+#tease{min-height:2rem;color:var(--gold);font-style:italic}
+#music{position:fixed;right:1rem;bottom:1rem;z-index:5;padding:.5rem .9rem}
+.fall{position:fixed;top:-2rem;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fall{display:none}}
+</style>
 </head>
-<body class="bg-valentine min-h-screen overflow-x-hidden relative">
+<body>
+<audio id="song" src="romantic-piano-431010.mp3" loop preload="auto"></audio>
 
-<audio id="bgMusic" loop preload="auto" muted>
-    <source src="./romantic-piano-431010.mp3" type="audio/mpeg">
-    Your browser does not support the audio element.
-</audio>
+<section id="s1" class="on">
+  <p>A little something made only for</p>
+  <h1>Sarah Adunoluwa</h1>
+  <div class="env" aria-hidden="true"></div>
+  <p>Turn your volume up, then open it.</p>
+  <button id="open">Open my letter</button>
+</section>
 
-<!-- Floating Hearts -->
-<div id="floatingHearts" class="fixed inset-0 pointer-events-none"></div>
+<section id="s2">
+  <h2>My favourite face</h2>
+  <div class="frame">
+    <div class="view"><div class="track" id="track"></div></div>
+    <div class="cap" id="cap" aria-live="polite"></div>
+  </div>
+  <div class="nav">
+    <button id="prev" aria-label="Previous photo">‹</button>
+    <span id="count"></span>
+    <button id="next" aria-label="Next photo">›</button>
+  </div>
+  <div class="letter">
+    <p>To My Sweet Sarah Adunoluwa Bamigboye ❤️</p>
+    <p>Meeting you has been one of the most beautiful things life has given me. Ever since you came into my world, you've brought laughter, happiness, peace and a love that makes me want to become a better man every single day.</p>
+    <p>I love your beautiful heart, your smile, your kindness, your ambition and the way you care so deeply for the people around you. I love your strength, your faith, your romantic side and the way you make me feel supported, respected and appreciated. Honestly, there's something so special about you that I never want to take for granted.</p>
+    <p>I want to be your safe place, your biggest cheerleader, your prayer partner and the man who never stops making you feel loved. I want us to grow, win, laugh, pray and create beautiful memories together.</p>
+    <p>
+        Sarah, my love, will you do me the honour of being my girlfriend? Will you let me make this beautiful connection something even more special? 
+    </p>
+    <p class="sign" id="from"></p>
+  </div>
+  <h2>will you be my girlfriend?❤️</h2>
+  <p id="tease" aria-live="polite"></p>
+  <div class="choices">
+    <button id="yes">Yes, I will ❤</button>
+    <button id="no">No</button>
+  </div>
+</section>
 
-<!-- Main Content -->
-<div class="relative z-10 flex min-h-screen items-center justify-center p-4 sm:p-6">
+<section id="s3">
+  <h1>She said yes!</h1>
+  <p style="font-size:4rem">💞</p>
+  <p>Sarah Adunoluwa Bamigboye, you have just made me the happiest man. I promise to take good care of your heart.</p>
+  <!-- <p>Now screenshot this and send it to me, my girlfriend. 🥰</p> -->
+</section>
 
-    <!-- PAGE 1: Name Input -->
-    <div id="page1" class="bg-white/95 backdrop-blur-lg rounded-3xl p-8 sm:p-16 max-w-lg w-full shadow-2xl text-center border-4 border-pink-200/30">
-        <div class="text-6xl sm:text-7xl mb-6 bounce-animation">💌</div>
-        
-        <h1 class="text-4xl sm:text-5xl mb-4 font-pacifico text-pink-600">
-            Create Your Valentine Surprise
-        </h1>
-        
-        <p class="text-lg sm:text-xl text-gray-600 mb-8 font-semibold">
-            Make someone's day extra special ✨
-        </p>
-        
-        <input 
-            type="text" 
-            id="nameInput" 
-            placeholder="Enter their name... 💖"
-            class="input-field w-full p-4 sm:p-5 text-base sm:text-lg rounded-2xl border-2 border-pink-300 outline-none mb-6 font-semibold text-pink-600"
-        />
-        
-        <button 
-            id="generateBtn"
-            class="w-full p-4 sm:p-5 text-lg sm:text-xl font-bold bg-gradient-to-r from-pink-400 to-pink-600 text-white rounded-2xl cursor-pointer active:scale-95 transition-transform"
-        >
-            Generate Valentine Link 💖
-        </button>
-        
-        <!-- Generated Link -->
-        <div id="linkSection" class="hidden mt-8 p-5 bg-gradient-to-r from-pink-50 to-pink-100 rounded-2xl border-2 border-dashed border-pink-400">
-            <p class="text-sm text-gray-600 mb-3 font-semibold">
-                🎉 Your special link is ready!
-            </p>
-            <div id="generatedLink" class="bg-white p-3 rounded-xl mb-4 break-all text-sm text-pink-600 font-semibold"></div>
-            
-            <button 
-                id="copyBtn"
-                class="px-6 py-3 bg-pink-400 text-white rounded-xl cursor-pointer font-semibold text-base flex items-center gap-2 mx-auto active:scale-95 transition-transform"
-            >
-                <span id="copyIcon">📋</span> <span id="copyText">Copy Link</span>
-            </button>
-        </div>
-    </div>
-
-    <!-- PAGE 2: Will you be my Valentine? -->
-    <div id="page2" class="hidden bg-white/95 backdrop-blur-lg rounded-3xl p-8 sm:p-16 max-w-xl w-full shadow-2xl text-center border-4 border-pink-200/30 relative">
-        <div class="text-7xl sm:text-8xl mb-6 pulse-animation">💖</div>
-        
-        <h1 class="text-4xl sm:text-5xl mb-4 font-pacifico text-pink-600 leading-tight">
-            Hey <span id="userName"></span> 🥺💖
-        </h1>
-        
-        <p class="text-2xl sm:text-3xl text-gray-600 mb-10 font-semibold">
-            Will you be my Valentine?
-        </p>
-        
-        <div id="funnyMessage" class="hidden absolute -top-12 sm:-top-16 left-1/2 -translate-x-1/2 bg-pink-400 text-white px-5 sm:px-6 py-3 sm:py-4 rounded-2xl text-base sm:text-lg font-semibold shadow-lg whitespace-nowrap shake-animation">
-        </div>
-        
-        <div class="flex flex-col sm:flex-row gap-6 sm:gap-8 justify-center items-center relative min-h-[100px]">
-            <button 
-                id="yesBtn"
-                class="yes-button px-12 sm:px-16 py-4 sm:py-5 text-xl sm:text-2xl font-bold bg-gradient-to-r from-green-500 to-green-600 text-white rounded-2xl cursor-pointer active:scale-95 transition-transform"
-            >
-                YES 💘
-            </button>
-            
-            <button 
-                id="noBtn"
-                class="px-12 sm:px-16 py-4 sm:py-5 text-xl sm:text-2xl font-bold bg-gradient-to-r from-pink-400 to-pink-600 text-white rounded-2xl cursor-pointer active:scale-95 transition-all"
-                style="transition: transform 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);"
-            >
-                NO 🙄
-            </button>
-        </div>
-        
-        <div class="mt-10 flex justify-center gap-4 text-3xl sm:text-4xl">
-            <span class="pulse-animation">✨</span>
-            <span class="pulse-animation" style="animation-delay:0.2s">❤️</span>
-            <span class="pulse-animation" style="animation-delay:0.4s">✨</span>
-        </div>
-    </div>
-
-    <!-- PAGE 3: Celebration -->
-    <div id="page3" class="hidden bg-white/95 backdrop-blur-lg rounded-3xl p-10 sm:p-20 max-w-xl w-full shadow-2xl text-center border-4 border-pink-200/30">
-        <div class="text-7xl sm:text-9xl mb-6">🎉💖🎊</div>
-        
-        <h1 class="text-5xl sm:text-6xl mb-5 font-pacifico text-pink-600">
-            Yayyy!!
-        </h1>
-        
-        <p class="text-3xl sm:text-4xl text-gray-600 mb-6 font-semibold leading-relaxed">
-            💃🕺
-        </p>
-        
-        <p class="text-2xl sm:text-3xl text-pink-400 font-bold">
-            You just made someone very happy ❤️
-        </p>
-        
-        <div class="mt-10 flex justify-center gap-4 sm:gap-6 text-4xl sm:text-5xl">
-            <span class="bounce-animation">❤️</span>
-            <span class="bounce-animation" style="animation-delay:0.2s">💕</span>
-            <span class="bounce-animation" style="animation-delay:0.4s">💖</span>
-            <span class="bounce-animation" style="animation-delay:0.6s">💗</span>
-        </div>
-    </div>
-
-</div>
-
-<!-- Confetti layer -->
-<div id="confettiContainer" class="fixed inset-0 pointer-events-none z-50"></div>
+<button id="music" aria-label="Turn music on or off">♫ Play</button>
 
 <script>
-// ──────────────────────────────────────────────
-let dodgeCount = 0;
-const funnyMessages = [
-    "Hey! Why you running? 😭",
-    "You can't say nooo 😂",
-    "Come on, just say yes! 🥺",
-    "The NO button is broken! 💔",
-    "It's destiny, stop fighting it! ✨",
-    "I see what you're doing... 👀",
-    "YES is the only option here 😌",
-    "This is getting ridiculous 🤣",
-    "Just give up and click YES! 💖"
-];
+// ===== EDIT HERE =====
+const HIS_NAME = "Solomon Adegbola";   // put your friend's name, e.g. "Tunde"
+const PHOTOS = ["img4.jpeg","img2.jpeg","img3.jpeg","img1.jpeg","img5.jpeg","img6.jpeg"];
+const CAPTIONS = ["That smile","My sweetness","Simply beautiful","My favourite person","My Partner","The one for me"];
+// =====================
+const $ = id => document.getElementById(id);
+$("from").textContent = "Yours, " + (HIS_NAME || "the one who adores you");
 
-function createFloatingHearts() {
-    const container = document.getElementById('floatingHearts');
-    for (let i = 0; i < 12; i++) {   // reduced count for mobile performance
-        const heart = document.createElement('div');
-        heart.className = 'floating-heart absolute text-3xl sm:text-4xl opacity-40';
-        heart.innerHTML = '❤️';
-        heart.style.left = Math.random() * 100 + '%';
-        heart.style.bottom = '-60px';
-        heart.style.animationDuration = (9 + Math.random() * 5) + 's';
-        heart.style.animationDelay = Math.random() * 6 + 's';
-        container.appendChild(heart);
-    }
+const song = $("song"); song.volume = .35;
+const label = () => $("music").textContent = song.paused ? "♫ Play" : "♫ Pause";
+song.onplay = song.onpause = label;
+const play = () => song.play().catch(() => {});
+play(); // most phones block this until the first tap
+$("music").onclick = () => song.paused ? play() : song.pause();
+
+function show(id){
+  document.querySelectorAll("section").forEach(s => s.classList.toggle("on", s.id === id));
+  scrollTo(0,0);
 }
+$("open").onclick = () => { play(); show("s2"); start(); };
 
-function checkURLForName() {
-    const params = new URLSearchParams(window.location.search);
-    const name = params.get('name');
-    if (name) {
-        document.getElementById('userName').textContent = decodeURIComponent(name);
-        showPage('page2');
-    }
+// Carousel: photos that are missing are skipped
+let i = 0, timer, names = [];
+function go(n){
+  const total = names.length;
+  if(!total) return;
+  i = (n + total) % total;
+  $("track").style.transform = `translateX(-${i*100}%)`;
+  $("cap").textContent = CAPTIONS[i % CAPTIONS.length];
+  $("count").textContent = `${i+1} of ${total}`;
 }
-
-function showPage(pageId) {
-    document.querySelectorAll('#page1, #page2, #page3').forEach(el => el.classList.add('hidden'));
-    document.getElementById(pageId).classList.remove('hidden');
-}
-
-// ─── Page 1 logic ──────────────────────────────────────
-document.getElementById('generateBtn').onclick = () => {
-    const name = document.getElementById('nameInput').value.trim();
-    if (!name) return;
-    
-    const link = `${location.origin}${location.pathname}?name=${encodeURIComponent(name)}`;
-    document.getElementById('generatedLink').textContent = link;
-    document.getElementById('linkSection').classList.remove('hidden');
-};
-
-document.getElementById('nameInput').onkeypress = e => {
-    if (e.key === 'Enter') document.getElementById('generateBtn').click();
-};
-
-document.getElementById('copyBtn').onclick = function() {
-    const link = document.getElementById('generatedLink').textContent;
-    navigator.clipboard.writeText(link).then(() => {
-        this.classList.remove('bg-pink-400');
-        this.classList.add('bg-green-500');
-        document.getElementById('copyIcon').textContent = '✅';
-        document.getElementById('copyText').textContent = 'Copied!';
-        setTimeout(() => {
-            this.classList.remove('bg-green-500');
-            this.classList.add('bg-pink-400');
-            document.getElementById('copyIcon').textContent = '📋';
-            document.getElementById('copyText').textContent = 'Copy Link';
-        }, 2200);
-    });
-};
-
-// ─── Page 2 logic ──────────────────────────────────────
-function moveNoButton() {
-    dodgeCount++;
-    const msgDiv = document.getElementById('funnyMessage');
-    const idx = Math.min(dodgeCount - 1, funnyMessages.length - 1);
-    msgDiv.textContent = funnyMessages[idx];
-    msgDiv.classList.remove('hidden');
-    void msgDiv.offsetWidth;
-    msgDiv.classList.add('shake-animation');
-    setTimeout(() => msgDiv.classList.add('hidden'), 2200);
-
-    const chaos = 1 + dodgeCount * 0.25;
-    const maxMove = Math.min(180, 70 + dodgeCount * 12);
-    const x = (Math.random() - 0.5) * maxMove * chaos;
-    const y = (Math.random() - 0.5) * maxMove * chaos;
-    
-    const btn = document.getElementById('noBtn');
-    btn.style.transform = `translate(${x}px, ${y}px)`;
-    
-    const speed = Math.max(0.12, 0.35 - dodgeCount * 0.025);
-    btn.style.transition = `transform ${speed}s cubic-bezier(0.68,-0.55,0.265,1.55)`;
-}
-
-document.getElementById('noBtn').onmouseenter = moveNoButton;
-document.getElementById('noBtn').onclick = moveNoButton;
-
-document.getElementById('yesBtn').onclick = () => {
-    createConfetti();
-    showPage('page3');
-};
-
-function createConfetti() {
-    const container = document.getElementById('confettiContainer');
-    const items = ['💖','💕','💗','💓','💝','🎉','✨','🌟'];
-    for (let i = 0; i < 40; i++) {   // reduced for mobile
-        const c = document.createElement('div');
-        c.className = 'confetti fixed text-3xl sm:text-4xl';
-        c.textContent = items[Math.floor(Math.random()*items.length)];
-        c.style.left = Math.random()*100 + '%';
-        c.style.top = '-40px';
-        c.style.animationDuration = (1.8 + Math.random()*2.2) + 's';
-        container.appendChild(c);
-        setTimeout(() => c.remove(), 4500);
-    }
-}
-
-// ─── Init ──────────────────────────────────────────────
-window.addEventListener('load', () => {
-    createFloatingHearts();
-    checkURLForName();
-
-    const music = document.getElementById('bgMusic');
-    music.volume = 0.25;
-    music.play().catch(() => {
-        document.body.addEventListener('touchend', () => {
-            music.muted = false;
-            music.play();
-        }, { once: true });
-    });
+function start(){ clearInterval(timer); timer = setInterval(() => go(i+1), 3800); }
+Promise.all(PHOTOS.map(src => new Promise(done => {
+  const img = new Image();
+  img.onload = () => done(img); img.onerror = () => done(null);
+  img.src = src; img.alt = "Sarah";
+}))).then(list => {
+  let items = list.filter(Boolean);
+  if(!items.length) items = PHOTOS;
+  names = items;
+  items.forEach(x => {
+    const d = document.createElement("div"); d.className = "slide";
+    d.append(typeof x === "string" ? "Add " + x : x);
+    $("track").append(d);
+  });
+  go(0);
 });
+$("prev").onclick = () => { go(i-1); start(); };
+$("next").onclick = () => { go(i+1); start(); };
+let x0;
+$("track").onpointerdown = e => x0 = e.clientX;
+$("track").onpointerup = e => { const d = e.clientX - x0; if(Math.abs(d) > 40){ go(d < 0 ? i+1 : i-1); start(); } };
+
+// The shy "No" button
+const lines = ["Ah ah, Sarah! 😂","Are you sure? 🥺","Think am well o 👀","The Yes button is right there","Your finger must have slipped","Abeg, just say yes ❤"];
+let tries = 0;
+function dodge(){
+  $("tease").textContent = lines[tries % lines.length];
+  tries++;
+  $("no").style.translate = `${(Math.random()-.5)*160}px ${(Math.random()-.5)*90}px`;
+  $("yes").style.scale = Math.min(1 + tries*.06, 1.35);
+}
+$("no").onclick = dodge;
+$("no").onpointerenter = e => { if(e.pointerType === "mouse") dodge(); };
+
+function rain(n){
+  for(let k=0;k<n;k++){
+    const h = document.createElement("span");
+    h.className = "fall";
+    h.textContent = ["❤","💖","🌹","✨"][k%4];
+    h.style.cssText = `left:${Math.random()*95}vw;font-size:${1+Math.random()*1.5}rem;animation-duration:${3+Math.random()*4}s;animation-delay:${Math.random()*2}s`;
+    document.body.append(h);
+    setTimeout(() => h.remove(), 10000);
+  }
+}
+$("yes").onclick = () => { show("s3"); play(); rain(80); clearInterval(timer); };
+rain(15);
 </script>
 </body>
-    </html>
+</html>
